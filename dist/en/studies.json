@@ -1,0 +1,448 @@
+[
+  {
+    "title": "Macular OCT",
+    "result": "/assets/estudio-1-result.webp",
+    "photo": "/assets/estudio-1-photo.webp",
+    "source": "",
+    "credit": "Visual recreation of the reference report",
+    "illustration": true,
+    "color": "#e5f1ff",
+    "report": true,
+    "aliases": [
+      "Macular tomography",
+      "OCT macular",
+      "Retinal optical coherence tomography"
+    ],
+    "purpose": "It obtains cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
+    "uses": [
+      "Macular edema, including diabetes-related edema.",
+      "Macular degeneration and macular holes.",
+      "Epiretinal membranes and vitreomacular traction."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/diseases/what-is-optical-coherence-tomography",
+    "category": "Retina",
+    "tagline": "A look at the layers of your retina.",
+    "description": "It obtains cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
+    "detail": "Layers and thickness of the macula."
+  },
+  {
+    "title": "Optic nerve OCT",
+    "result": "/assets/estudio-2-result.webp",
+    "photo": "/assets/estudio-2-photo.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "color": "#ede9fb",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Optic nerve tomography",
+      "Optic disc OCT",
+      "Nerve fiber OCT / RNFL"
+    ],
+    "purpose": "It analyzes the optic nerve head and retinal nerve fiber thickness. Comparing measurements over time helps identify tissue loss and monitor changes, alongside visual field testing and clinical examination.",
+    "uses": [
+      "Assessment of suspected glaucoma.",
+      "Monitoring structural damage from glaucoma.",
+      "Assessment of optic nerve fiber abnormalities."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Macular_OCT_Imaging_in_Glaucoma",
+    "category": "Optic nerve",
+    "tagline": "Information to care for your optic nerve.",
+    "description": "It analyzes the optic nerve head and retinal nerve fiber thickness. Comparing measurements over time helps identify tissue loss and monitor changes, alongside visual field testing and clinical examination.",
+    "detail": "Optic nerve and nerve fibers."
+  },
+  {
+    "title": "Anterior segment OCT",
+    "result": "/assets/estudio-3-result.webp",
+    "photo": "/assets/estudio-3-photo.webp",
+    "source": "",
+    "credit": "Visual recreation of the reference report",
+    "color": "#e1f5f6",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "OCT anterior",
+      "Anterior segment tomography",
+      "AS-OCT"
+    ],
+    "purpose": "It uses light to obtain detailed cross-sections of the cornea and the front of the eye. It assesses corneal thickness and layers, as well as the width of the angle through which fluid drains from the eye.",
+    "uses": [
+      "Narrow angles and assessment of angle-closure risk.",
+      "Changes in corneal structure.",
+      "Follow-up after corneal surgery or transplantation."
+    ],
+    "clinicalSource": "https://www.aao.org/education/disease-review/anterior-segment-imaging-3",
+    "category": "Cornea",
+    "tagline": "Details of the front of your eye.",
+    "description": "It uses light to obtain detailed cross-sections of the cornea and the front of the eye. It assesses corneal thickness and layers, as well as the width of the angle through which fluid drains from the eye.",
+    "detail": "Cornea and anterior segment."
+  },
+  {
+    "title": "Ocular ultrasound · B-scan",
+    "result": "/assets/estudio-4-result.webp",
+    "photo": "/assets/estudio-4-photo.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "color": "#e7edf8",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Ocular ultrasonography",
+      "B-scan ultrasound",
+      "B-scan"
+    ],
+    "purpose": "It creates images of the inside of the eye using sound waves. It is especially useful when a dense cataract, corneal opacity or hemorrhage prevents a clear view of the retina during an examination.",
+    "uses": [
+      "Retinal detachment and vitreous abnormalities.",
+      "Vitreous hemorrhage and choroidal detachment.",
+      "Intraocular masses and fundus assessment when the optical media are opaque."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Echography_(ultrasound)",
+    "category": "Ultrasound",
+    "tagline": "Images from inside your eye.",
+    "description": "It creates images of the inside of the eye using sound waves. It is especially useful when a dense cataract, corneal opacity or hemorrhage prevents a clear view of the retina during an examination.",
+    "detail": "Images of the internal structures of the eye."
+  },
+  {
+    "title": "Ocular ultrasound · A-scan",
+    "result": "/assets/ultrasonido-modo-a.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "color": "#eaf2d9",
+    "illustration": true,
+    "report": true,
+    "clinicalSource": "https://www.accessdata.fda.gov/cdrh_docs/pdf9/K093371.pdf",
+    "frames": [
+      {
+        "kind": "result",
+        "src": "/assets/ultrasonido-modo-a.webp",
+        "label": "Ultrasound biometry · A-scan",
+        "credit": "Illustrative recreation · no patient data"
+      }
+    ],
+    "aliases": [
+      "A-scan ultrasound",
+      "A-scan",
+      "Ultrasound biometry",
+      "Echobiometry"
+    ],
+    "purpose": "It records echoes from eye structures as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
+    "uses": [
+      "Obtaining measurements for intraocular lens calculation.",
+      "Planning cataract surgery.",
+      "Complementing measurements when optical biometry cannot obtain an adequate reading."
+    ],
+    "category": "Ultrasound",
+    "tagline": "Measuring your eye with ultrasound.",
+    "description": "It records echoes from eye structures as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
+    "detail": "Axial length, anterior chamber depth and lens thickness."
+  },
+  {
+    "title": "Specular microscopy",
+    "result": "/assets/estudio-5-result.webp",
+    "photo": "/assets/estudio-5-photo.webp",
+    "source": "",
+    "credit": "Visual recreation of the reference report",
+    "illustration": true,
+    "report": true,
+    "color": "#e4f3eb",
+    "aliases": [
+      "Endothelial cell count",
+      "Conteo endotelial",
+      "Endothelial microscopy"
+    ],
+    "purpose": "It photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
+    "uses": [
+      "Fuchs endothelial dystrophy and corneal guttata.",
+      "Endothelial cell loss or abnormalities.",
+      "Corneal assessment before cataract surgery and endothelial follow-up."
+    ],
+    "clinicalSource": "https://www.aao.org/eyenet/article/evaluation-and-management-of-fuchs-dystrophy",
+    "category": "Cornea",
+    "tagline": "Understand the cells of your cornea.",
+    "description": "It photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
+    "detail": "Corneal endothelial cells."
+  },
+  {
+    "title": "Corneal topography",
+    "result": "/assets/estudio-6-result.webp",
+    "photo": "/assets/estudio-6-photo.webp",
+    "source": "https://www.mediworks.biz/anterior-segment-analyzer/scansys-ta517-3d-anterior-segment-analyzer.html",
+    "credit": "MediWorks · Scansys",
+    "color": "#fff0de",
+    "aliases": [
+      "Mapa corneal",
+      "Corneal curvature mapping",
+      "Corneal surface mapping"
+    ],
+    "purpose": "It maps corneal shape and curvature to identify regular and irregular areas. On systems with corneal tomography, the analysis may also include elevation of both surfaces and the distribution of thickness.",
+    "uses": [
+      "Detection and monitoring of keratoconus and other ectasias.",
+      "Irregular astigmatism and changes caused by corneal scars.",
+      "Planning refractive surgery and fitting contact lenses."
+    ],
+    "clinicalSource": "https://aao.org/eye-health/treatments/corneal-topography-5",
+    "category": "Cornea",
+    "tagline": "A map of your corneal surface.",
+    "description": "It maps corneal shape and curvature to identify regular and irregular areas. On systems with corneal tomography, the analysis may also include elevation of both surfaces and the distribution of thickness.",
+    "detail": "Corneal shape and curvature."
+  },
+  {
+    "title": "Ocular biometry",
+    "result": "/assets/estudio-7-result.webp",
+    "photo": "/assets/estudio-7-photo.webp",
+    "source": "https://optopol.com/products/revo-fc/",
+    "credit": "Simplified illustrative report · example data",
+    "illustration": true,
+    "report": true,
+    "color": "#f4e9f7",
+    "aliases": [
+      "Optical biometry",
+      "Axial length measurement",
+      "OCT-based ocular biometry, depending on the device"
+    ],
+    "purpose": "It measures eye dimensions such as axial length, anterior chamber depth and lens thickness, depending on the device. Optical biometry uses light; A-scan takes these measurements using ultrasound.",
+    "uses": [
+      "Planning cataract surgery.",
+      "Obtaining measurements to calculate intraocular lens power.",
+      "Assessing eye dimensions according to the medical indication."
+    ],
+    "clinicalSource": "https://optopol.com/products/revo-fc/",
+    "category": "Surgical planning",
+    "tagline": "Measurements that make a difference.",
+    "description": "It measures eye dimensions such as axial length, anterior chamber depth and lens thickness, depending on the device. Optical biometry uses light; A-scan takes these measurements using ultrasound.",
+    "detail": "Eye dimensions."
+  },
+  {
+    "title": "Intraocular lens calculation",
+    "result": "/assets/estudio-8-result.webp",
+    "photo": "/assets/estudio-8-photo.webp",
+    "source": "",
+    "credit": "Illustrative report supplied by the clinic · not a calculation for clinical use",
+    "illustration": true,
+    "report": true,
+    "color": "#e6ecff",
+    "aliases": [
+      "IOL calculation",
+      "Intraocular lens power calculation",
+      "Biometric IOL calculation"
+    ],
+    "purpose": "It combines eye measurements and corneal curvature in formulas to estimate the power of the lens to be implanted. It considers your agreed visual target and, where appropriate, astigmatism correction.",
+    "uses": [
+      "Choosing lens power for cataract surgery.",
+      "Planning the distance or near vision target.",
+      "Personalizing calculations for eyes with previous refractive surgery."
+    ],
+    "clinicalSource": "https://optopol.com/products/revo-fc/",
+    "category": "Surgical planning",
+    "tagline": "A choice based on your measurements.",
+    "description": "It combines eye measurements and corneal curvature in formulas to estimate the power of the lens to be implanted. It considers your agreed visual target and, where appropriate, astigmatism correction.",
+    "detail": "Lens power and visual target."
+  },
+  {
+    "title": "OCT angiography",
+    "result": "/assets/estudio-9-result.webp",
+    "photo": "/assets/estudio-9-photo.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "color": "#dff3f0",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "OCTA",
+      "OCT-based angiography",
+      "Optical coherence tomography angiography"
+    ],
+    "purpose": "It maps small retinal and choroidal blood vessels using signals from blood movement. No dye injection is needed, and it complements structural OCT images.",
+    "uses": [
+      "Abnormal vessels associated with macular degeneration.",
+      "Circulatory changes in diabetic retinopathy.",
+      "Vascular abnormalities and areas with reduced retinal perfusion."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/diseases/what-is-optical-coherence-tomography",
+    "category": "Retina",
+    "tagline": "A look at your retinal circulation.",
+    "description": "It maps small retinal and choroidal blood vessels using signals from blood movement. No dye injection is needed, and it complements structural OCT images.",
+    "detail": "Blood vessels in the retina and choroid."
+  },
+  {
+    "title": "Visual field testing",
+    "result": "/assets/estudio-10-result.webp",
+    "photo": "/assets/estudio-10-photo.webp",
+    "source": "",
+    "credit": "Visual recreation of the reference report",
+    "realPhoto": true,
+    "photoCredit": "Carrot (formerly Virtual Field) · reference photograph",
+    "photoSource": "https://carrot.io/",
+    "illustration": true,
+    "report": true,
+    "color": "#e8ecfa",
+    "aliases": [
+      "Visual field examination",
+      "Perimetry",
+      "Computerized visual field testing"
+    ],
+    "purpose": "It measures visual sensitivity at different points while you keep your gaze fixed. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
+    "uses": [
+      "Detection and monitoring of visual loss from glaucoma.",
+      "Abnormalities of the optic nerve or visual pathway.",
+      "Monitoring certain treatments, such as hydroxychloroquine, when indicated."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/tips-prevention/prueba-de-campo-visual",
+    "category": "Optic nerve",
+    "tagline": "Exploring your vision beyond the center.",
+    "description": "It measures visual sensitivity at different points while you keep your gaze fixed. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
+    "detail": "Sensitivity in different areas of vision."
+  },
+  {
+    "title": "UBM",
+    "result": "/assets/estudio-11-result.webp",
+    "photo": "/assets/estudio-11-photo.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "realPhoto": true,
+    "photoCredit": "UBM examination · reference image",
+    "photoSource": "",
+    "color": "#f8e8e6",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Ultrasound biomicroscopy",
+      "Ultrasonic biomicroscopy",
+      "High-frequency anterior segment ultrasound"
+    ],
+    "purpose": "It uses high-frequency ultrasound to study the iris, angle and ciliary body in detail. It reveals structures behind the iris that cannot be seen directly during a routine examination.",
+    "uses": [
+      "Angle-closure glaucoma and plateau iris.",
+      "Iris and ciliary body cysts or masses.",
+      "Intraocular lens position and changes after trauma or surgery."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Ultrasound_Biomicroscopy",
+    "category": "Ultrasound",
+    "tagline": "Looking beyond the iris.",
+    "description": "It uses high-frequency ultrasound to study the iris, angle and ciliary body in detail. It reveals structures behind the iris that cannot be seen directly during a routine examination.",
+    "detail": "Angle, iris, ciliary body and lens."
+  },
+  {
+    "title": "Refraction",
+    "result": "/assets/estudio-12-result.webp",
+    "photo": "/assets/estudio-12-photo.webp",
+    "source": "",
+    "credit": "Autorefraction example · no identifying data",
+    "color": "#f5eddd",
+    "aliases": [
+      "Prescription examination",
+      "Ocular refraction",
+      "Autorefraction as an initial measurement"
+    ],
+    "purpose": "It assesses how your eyes focus and which optical correction may improve your vision. The automated measurement guides the prescription; testing with lenses allows it to be adjusted to your responses and visual needs.",
+    "uses": [
+      "Nearsightedness, farsightedness and astigmatism.",
+      "Near vision support for presbyopia.",
+      "Updating your glasses prescription."
+    ],
+    "clinicalSource": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors",
+    "category": "Prescription",
+    "tagline": "The starting point for your prescription.",
+    "description": "It assesses how your eyes focus and which optical correction may improve your vision. The automated measurement guides the prescription; testing with lenses allows it to be adjusted to your responses and visual needs.",
+    "detail": "Prescription and visual focus."
+  },
+  {
+    "title": "Dry eye testing",
+    "result": "/assets/meibografia.webp",
+    "photo": "/assets/diagnostico.webp",
+    "source": "https://www.moptim.cn/pro_view-18.html",
+    "credit": "Moptim · reference image",
+    "frames": [
+      {
+        "kind": "result",
+        "src": "/assets/meibografia.webp",
+        "label": "Meibography",
+        "description": "Examines the structure of the meibomian glands.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · reference image"
+      },
+      {
+        "kind": "result",
+        "src": "/assets/nibut.webp",
+        "label": "Tear break-up time (TBUT)",
+        "description": "Assesses tear film stability between blinks.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · reference image"
+      },
+      {
+        "kind": "result",
+        "src": "/assets/interferometria.webp",
+        "label": "Interferometry",
+        "description": "Examines patterns in the tear film's lipid layer.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · reference image"
+      },
+      {
+        "kind": "result",
+        "src": "/assets/tincion.webp",
+        "label": "Fluorescein staining",
+        "description": "Helps identify ocular surface abnormalities.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · reference image"
+      },
+      {
+        "kind": "result",
+        "src": "/assets/menisco.webp",
+        "label": "Tear meniscus height",
+        "description": "Provides information about tear volume along the eyelid margin.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · reference image"
+      },
+      {
+        "kind": "photo",
+        "src": "/assets/diagnostico.webp",
+        "label": "Dry eye assessment",
+        "credit": "Generated illustrative scene"
+      }
+    ],
+    "color": "#e2f3f7",
+    "aliases": [
+      "Tear film analysis",
+      "Dry eye profile",
+      "Ocular surface assessment"
+    ],
+    "purpose": "Five tests provide information about tear stability, oil content, volume and the condition of the ocular surface. Meibography shows the structure of the meibomian glands. Select each test to learn what it assesses.",
+    "uses": [
+      "Meibomian gland dysfunction and evaporative dry eye.",
+      "Reduced tear volume or tear film instability.",
+      "Ocular surface abnormalities and treatment follow-up."
+    ],
+    "clinicalSource": "https://www.moptim.cn/pro_view-18.html",
+    "category": "Ocular surface",
+    "tagline": "A comprehensive tear film assessment.",
+    "description": "Five tests provide information about tear stability, oil content, volume and the condition of the ocular surface. Meibography shows the structure of the meibomian glands. Select each test to learn what it assesses.",
+    "detail": "Meibography, tear break-up time, interferometry, fluorescein staining and tear meniscus height."
+  },
+  {
+    "title": "Demodex examination",
+    "result": "/assets/demodex-microscopio.webp",
+    "photo": "/assets/diagnostico.webp",
+    "source": "",
+    "credit": "Illustrative recreation · no patient data",
+    "clinicalSource": "https://www.aao.org/eyenet/article/demodex-friendly-commensal-or-fiendish-foe",
+    "color": "#f4e6ee",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Eyelash microscopy",
+      "Demodex screening",
+      "Eyelash examination for Demodex"
+    ],
+    "purpose": "It looks for Demodex mites by examining the eyelashes and, when indicated, viewing them under a microscope. Their presence is interpreted alongside eyelid-margin signs and the patient's symptoms.",
+    "uses": [
+      "Demodex-associated blepharitis.",
+      "Eyelid itching and deposits around the eyelashes.",
+      "Assessment of persistent eyelid-margin discomfort."
+    ],
+    "category": "Ocular surface",
+    "tagline": "A closer look at your eyelashes.",
+    "description": "It looks for Demodex mites by examining the eyelashes and, when indicated, viewing them under a microscope. Their presence is interpreted alongside eyelid-margin signs and the patient's symptoms.",
+    "detail": "Demodex, eyelashes and eyelid margins."
+  }
+]
