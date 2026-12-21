@@ -29,3 +29,7 @@ Cloudflare sirve el contenido de `dist` en el Worker `enlace-visual-estudios`, v
 El reporte de cálculo de LIO es la imagen aportada por la clínica y conserva su indicación de ejemplo sin uso clínico.
 
 Actualización móvil: portada integrada, títulos con separación, miniaturas completas de blog y tarjetas de estudios con imagen. Buscador en móvil y escritorio por nombre, sinónimos y utilidad clínica, combinado con filtros de categoría.
+
+## Medición
+
+Google Tag Manager `GTM-PXSVGBJC` se carga una vez desde el inicio del documento, con respaldo noscript. La etiqueta GA4 del contenedor envía a `G-54S89GD375` (propiedad 390764515, flujo 5632925326); no se agrega un gtag directo duplicado. GTM versión 11 incluye este dominio en el evento `whatsapp_click`. El evento mide un clic, no confirma una conversación o cita. La vinculación en Oftalmonet usa el sitio `studies` y filtra por este hostname.
