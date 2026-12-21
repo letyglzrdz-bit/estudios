@@ -10,10 +10,10 @@
     "report": true,
     "aliases": [
       "Macular tomography",
-      "OCT macular",
+      "Macular OCT",
       "Retinal optical coherence tomography"
     ],
-    "purpose": "It obtains cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
+    "purpose": "This scan produces cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
     "uses": [
       "Macular edema, including diabetes-related edema.",
       "Macular degeneration and macular holes.",
@@ -22,7 +22,7 @@
     "clinicalSource": "https://www.aao.org/eye-health/diseases/what-is-optical-coherence-tomography",
     "category": "Retina",
     "tagline": "A look at the layers of your retina.",
-    "description": "It obtains cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
+    "description": "This scan produces cross-sectional images of the macula, the part of the retina used for reading and recognizing details. It reveals its layers, measures thickness and identifies fluid accumulation or structural changes.",
     "detail": "Layers and thickness of the macula."
   },
   {
@@ -47,7 +47,7 @@
     ],
     "clinicalSource": "https://eyewiki.aao.org/Macular_OCT_Imaging_in_Glaucoma",
     "category": "Optic nerve",
-    "tagline": "Information to care for your optic nerve.",
+    "tagline": "A detailed view of your optic nerve.",
     "description": "It analyzes the optic nerve head and retinal nerve fiber thickness. Comparing measurements over time helps identify tissue loss and monitor changes, alongside visual field testing and clinical examination.",
     "detail": "Optic nerve and nerve fibers."
   },
@@ -61,7 +61,7 @@
     "illustration": true,
     "report": true,
     "aliases": [
-      "OCT anterior",
+      "Anterior segment OCT",
       "Anterior segment tomography",
       "AS-OCT"
     ],
@@ -95,7 +95,7 @@
     "uses": [
       "Retinal detachment and vitreous abnormalities.",
       "Vitreous hemorrhage and choroidal detachment.",
-      "Intraocular masses and fundus assessment when the optical media are opaque."
+      "Examining masses and the back of the eye when clouding blocks the view."
     ],
     "clinicalSource": "https://eyewiki.aao.org/Echography_(ultrasound)",
     "category": "Ultrasound",
@@ -126,15 +126,15 @@
       "Ultrasound biometry",
       "Echobiometry"
     ],
-    "purpose": "It records echoes from eye structures as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
+    "purpose": "This test records echoes from structures inside the eye as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
     "uses": [
-      "Obtaining measurements for intraocular lens calculation.",
+      "Taking measurements to calculate lens implant power.",
       "Planning cataract surgery.",
       "Complementing measurements when optical biometry cannot obtain an adequate reading."
     ],
     "category": "Ultrasound",
     "tagline": "Measuring your eye with ultrasound.",
-    "description": "It records echoes from eye structures as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
+    "description": "This test records echoes from structures inside the eye as peaks on a graph and measures distances inside the eye, especially its axial length. Immersion biometry uses a fluid medium for measurements.",
     "detail": "Axial length, anterior chamber depth and lens thickness."
   },
   {
@@ -148,10 +148,10 @@
     "color": "#e4f3eb",
     "aliases": [
       "Endothelial cell count",
-      "Conteo endotelial",
+      "Corneal endothelial cell count",
       "Endothelial microscopy"
     ],
-    "purpose": "It photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
+    "purpose": "This test photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
     "uses": [
       "Fuchs endothelial dystrophy and corneal guttata.",
       "Endothelial cell loss or abnormalities.",
@@ -160,7 +160,7 @@
     "clinicalSource": "https://www.aao.org/eyenet/article/evaluation-and-management-of-fuchs-dystrophy",
     "category": "Cornea",
     "tagline": "Understand the cells of your cornea.",
-    "description": "It photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
+    "description": "This test photographs the endothelium, the cell layer that helps keep the cornea clear. It analyzes the number, size and shape of the cells to assess this layer before and after surgery.",
     "detail": "Corneal endothelial cells."
   },
   {
@@ -171,7 +171,7 @@
     "credit": "MediWorks · Scansys",
     "color": "#fff0de",
     "aliases": [
-      "Mapa corneal",
+      "Corneal map",
       "Corneal curvature mapping",
       "Corneal surface mapping"
     ],
@@ -205,7 +205,7 @@
     "uses": [
       "Planning cataract surgery.",
       "Obtaining measurements to calculate intraocular lens power.",
-      "Assessing eye dimensions according to the medical indication."
+      "Measuring eye dimensions when needed for diagnosis or treatment planning."
     ],
     "clinicalSource": "https://optopol.com/products/revo-fc/",
     "category": "Surgical planning",
@@ -214,7 +214,7 @@
     "detail": "Eye dimensions."
   },
   {
-    "title": "Intraocular lens calculation",
+    "title": "Intraocular lens power calculation",
     "result": "/assets/estudio-8-result.webp",
     "photo": "/assets/estudio-8-photo.webp",
     "source": "",
@@ -227,7 +227,7 @@
       "Intraocular lens power calculation",
       "Biometric IOL calculation"
     ],
-    "purpose": "It combines eye measurements and corneal curvature in formulas to estimate the power of the lens to be implanted. It considers your agreed visual target and, where appropriate, astigmatism correction.",
+    "purpose": "Calculations use eye measurements and corneal curvature to estimate lens implant power. They take into account your planned focusing distance and, when needed, astigmatism correction.",
     "uses": [
       "Choosing lens power for cataract surgery.",
       "Planning the distance or near vision target.",
@@ -236,8 +236,8 @@
     "clinicalSource": "https://optopol.com/products/revo-fc/",
     "category": "Surgical planning",
     "tagline": "A choice based on your measurements.",
-    "description": "It combines eye measurements and corneal curvature in formulas to estimate the power of the lens to be implanted. It considers your agreed visual target and, where appropriate, astigmatism correction.",
-    "detail": "Lens power and visual target."
+    "description": "Calculations use eye measurements and corneal curvature to estimate lens implant power. They take into account your planned focusing distance and, when needed, astigmatism correction.",
+    "detail": "Lens power and your planned focusing distance."
   },
   {
     "title": "OCT angiography",
@@ -282,7 +282,7 @@
       "Perimetry",
       "Computerized visual field testing"
     ],
-    "purpose": "It measures visual sensitivity at different points while you keep your gaze fixed. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
+    "purpose": "This test measures how well you see at different points while you look straight ahead. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
     "uses": [
       "Detection and monitoring of visual loss from glaucoma.",
       "Abnormalities of the optic nerve or visual pathway.",
@@ -291,7 +291,7 @@
     "clinicalSource": "https://www.aao.org/eye-health/tips-prevention/prueba-de-campo-visual",
     "category": "Optic nerve",
     "tagline": "Exploring your vision beyond the center.",
-    "description": "It measures visual sensitivity at different points while you keep your gaze fixed. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
+    "description": "This test measures how well you see at different points while you look straight ahead. The resulting map identifies areas of reduced vision and allows comparison with later tests.",
     "detail": "Sensitivity in different areas of vision."
   },
   {
@@ -331,11 +331,11 @@
     "credit": "Autorefraction example · no identifying data",
     "color": "#f5eddd",
     "aliases": [
-      "Prescription examination",
+      "Glasses prescription test",
       "Ocular refraction",
       "Autorefraction as an initial measurement"
     ],
-    "purpose": "It assesses how your eyes focus and which optical correction may improve your vision. The automated measurement guides the prescription; testing with lenses allows it to be adjusted to your responses and visual needs.",
+    "purpose": "Refraction measures how your eyes focus to help determine your prescription. An automated reading provides a starting point, then we compare lenses with you to refine the prescription.",
     "uses": [
       "Nearsightedness, farsightedness and astigmatism.",
       "Near vision support for presbyopia.",
@@ -344,7 +344,7 @@
     "clinicalSource": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors",
     "category": "Prescription",
     "tagline": "The starting point for your prescription.",
-    "description": "It assesses how your eyes focus and which optical correction may improve your vision. The automated measurement guides the prescription; testing with lenses allows it to be adjusted to your responses and visual needs.",
+    "description": "Refraction measures how your eyes focus to help determine your prescription. An automated reading provides a starting point, then we compare lenses with you to refine the prescription.",
     "detail": "Prescription and visual focus."
   },
   {
