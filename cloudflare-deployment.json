@@ -1,0 +1,7 @@
+{
+  "worker": "enlace-visual-estudios",
+  "hostname": "estudios.enlacevisual.com.mx",
+  "assets_directory": "dist",
+  "deployment_method": "Cloudflare Workers Static Assets API",
+  "html_handling": "auto-trailing-slash"
+}

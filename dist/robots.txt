@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://estudios.enlacevisual.com.mx/sitemap.xml

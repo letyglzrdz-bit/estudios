@@ -1,0 +1,388 @@
+[
+  {
+    "title": "OCT de mácula",
+    "result": "assets/estudio-1-result.webp",
+    "photo": "assets/estudio-1-photo.webp",
+    "source": "",
+    "credit": "Recreación visual del reporte de referencia",
+    "illustration": true,
+    "color": "#e5f1ff",
+    "report": true,
+    "aliases": [
+      "Tomografía de mácula",
+      "OCT macular",
+      "Tomografía de coherencia óptica de retina"
+    ],
+    "purpose": "Obtiene imágenes en corte de la mácula, la parte de la retina que utilizamos para leer y reconocer detalles. Permite observar sus capas, medir su grosor e identificar acumulación de líquido o cambios en su estructura.",
+    "uses": [
+      "Edema macular, incluido el asociado a diabetes.",
+      "Degeneración macular y agujero macular.",
+      "Membrana epirretiniana y tracción vitreomacular."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/diseases/what-is-optical-coherence-tomography"
+  },
+  {
+    "title": "OCT de nervio óptico",
+    "result": "assets/estudio-2-result.webp",
+    "photo": "assets/estudio-2-photo.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "color": "#ede9fb",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Tomografía de nervio óptico",
+      "OCT de papila",
+      "OCT de fibras nerviosas / RNFL"
+    ],
+    "purpose": "Analiza la cabeza del nervio óptico y el grosor de las fibras nerviosas de la retina. Comparar las mediciones a lo largo del tiempo ayuda a reconocer pérdida de tejido y a vigilar cambios, junto con los campos visuales y la exploración clínica.",
+    "uses": [
+      "Estudio de sospecha de glaucoma.",
+      "Seguimiento del daño estructural por glaucoma.",
+      "Valoración de alteraciones de las fibras del nervio óptico."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Macular_OCT_Imaging_in_Glaucoma"
+  },
+  {
+    "title": "OCT de segmento anterior",
+    "result": "assets/estudio-3-result.webp",
+    "photo": "assets/estudio-3-photo.webp",
+    "source": "",
+    "credit": "Recreación visual del reporte de referencia",
+    "color": "#e1f5f6",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "OCT anterior",
+      "Tomografía de segmento anterior",
+      "AS-OCT"
+    ],
+    "purpose": "Utiliza luz para obtener cortes detallados de la córnea y de la parte anterior del ojo. Permite valorar el grosor y las capas corneales, así como la amplitud del ángulo por donde drena el líquido del ojo.",
+    "uses": [
+      "Ángulos estrechos y valoración del riesgo de cierre angular.",
+      "Cambios en la estructura de la córnea.",
+      "Seguimiento de cirugía o trasplante corneal."
+    ],
+    "clinicalSource": "https://www.aao.org/education/disease-review/anterior-segment-imaging-3"
+  },
+  {
+    "title": "Ultrasonido ocular · modo B",
+    "result": "assets/estudio-4-result.webp",
+    "photo": "assets/estudio-4-photo.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "color": "#e7edf8",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Ecografía ocular",
+      "Ecografía modo B",
+      "B-scan"
+    ],
+    "purpose": "Forma imágenes del interior del ojo mediante ondas de sonido. Es especialmente útil cuando una catarata densa, una opacidad corneal o una hemorragia impiden observar bien la retina durante la consulta.",
+    "uses": [
+      "Desprendimiento de retina y alteraciones del vítreo.",
+      "Hemorragia vítrea y desprendimiento coroideo.",
+      "Masas intraoculares y valoración del fondo de ojo con medios opacos."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Echography_(ultrasound)"
+  },
+  {
+    "title": "Ultrasonido ocular · modo A",
+    "result": "assets/ultrasonido-modo-a.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "color": "#eaf2d9",
+    "illustration": true,
+    "report": true,
+    "clinicalSource": "https://www.accessdata.fda.gov/cdrh_docs/pdf9/K093371.pdf",
+    "frames": [
+      {
+        "kind": "result",
+        "src": "assets/ultrasonido-modo-a.webp",
+        "label": "Biometría por ultrasonido · modo A",
+        "credit": "Recreación ilustrativa · sin datos de pacientes"
+      }
+    ],
+    "aliases": [
+      "Ecografía modo A",
+      "A-scan",
+      "Biometría ultrasónica",
+      "Ecobiometría"
+    ],
+    "purpose": "Registra los ecos de las estructuras oculares como picos en una gráfica y mide distancias dentro del ojo, especialmente su longitud axial. En la biometría por inmersión se utiliza un medio líquido para realizar las mediciones.",
+    "uses": [
+      "Obtener medidas para el cálculo del lente intraocular.",
+      "Planear la cirugía de catarata.",
+      "Complementar la medición cuando la biometría óptica no logra una lectura adecuada."
+    ]
+  },
+  {
+    "title": "Microscopia especular",
+    "result": "assets/estudio-5-result.webp",
+    "photo": "assets/estudio-5-photo.webp",
+    "source": "",
+    "credit": "Recreación visual del reporte de referencia",
+    "illustration": true,
+    "report": true,
+    "color": "#e4f3eb",
+    "aliases": [
+      "Recuento de células endoteliales",
+      "Conteo endotelial",
+      "Microscopía endotelial"
+    ],
+    "purpose": "Fotografía el endotelio, la capa de células que ayuda a mantener transparente la córnea. Analiza cuántas células hay y cómo son su tamaño y su forma, información útil para valorar la salud de esta capa antes y después de una cirugía.",
+    "uses": [
+      "Distrofia endotelial de Fuchs y córnea guttata.",
+      "Pérdida o alteraciones de células endoteliales.",
+      "Valoración corneal previa a cirugía de catarata y seguimiento del endotelio."
+    ],
+    "clinicalSource": "https://www.aao.org/eyenet/article/evaluation-and-management-of-fuchs-dystrophy"
+  },
+  {
+    "title": "Topografía corneal",
+    "result": "assets/estudio-6-result.webp",
+    "photo": "assets/estudio-6-photo.webp",
+    "source": "https://www.mediworks.biz/anterior-segment-analyzer/scansys-ta517-3d-anterior-segment-analyzer.html",
+    "credit": "MediWorks · Scansys",
+    "color": "#fff0de",
+    "aliases": [
+      "Mapa corneal",
+      "Mapeo de curvatura corneal",
+      "Topografía de córnea"
+    ],
+    "purpose": "Genera un mapa de la forma y la curvatura de la córnea para identificar zonas regulares e irregulares. En los equipos con tomografía corneal, el análisis también puede incluir elevación de ambas caras y distribución del grosor.",
+    "uses": [
+      "Detección y seguimiento de queratocono y otras ectasias.",
+      "Astigmatismo irregular y cambios por cicatrices corneales.",
+      "Planeación de cirugía refractiva y adaptación de lentes de contacto."
+    ],
+    "clinicalSource": "https://aao.org/eye-health/treatments/corneal-topography-5"
+  },
+  {
+    "title": "Biometría ocular",
+    "result": "assets/estudio-7-result.webp",
+    "photo": "assets/estudio-7-photo.webp",
+    "source": "https://optopol.com/products/revo-fc/",
+    "credit": "Reporte ilustrativo simplificado · datos de ejemplo",
+    "illustration": true,
+    "report": true,
+    "color": "#f4e9f7",
+    "aliases": [
+      "Biometría óptica",
+      "Medición de longitud axial",
+      "Biometría ocular por OCT, según el equipo"
+    ],
+    "purpose": "Mide dimensiones del ojo, como la longitud axial, la profundidad de la cámara anterior y el grosor del cristalino, según el equipo utilizado. La biometría óptica utiliza luz; el modo A realiza estas mediciones con ultrasonido.",
+    "uses": [
+      "Planeación de cirugía de catarata.",
+      "Obtención de medidas para calcular la potencia del lente intraocular.",
+      "Evaluación de las dimensiones oculares según la indicación médica."
+    ],
+    "clinicalSource": "https://optopol.com/products/revo-fc/"
+  },
+  {
+    "title": "Cálculo de lente intraocular",
+    "result": "assets/estudio-8-result.webp",
+    "photo": "assets/estudio-8-photo.webp",
+    "source": "",
+    "credit": "Reporte ilustrativo aportado por la clínica · no es un cálculo para uso clínico",
+    "illustration": true,
+    "report": true,
+    "color": "#e6ecff",
+    "aliases": [
+      "Cálculo de LIO",
+      "Cálculo de potencia del lente intraocular",
+      "Cálculo biométrico de LIO"
+    ],
+    "purpose": "Integra las medidas del ojo y la curvatura de la córnea mediante fórmulas para estimar la potencia del lente que se implantará. Se considera el objetivo visual acordado contigo y, cuando corresponde, la corrección del astigmatismo.",
+    "uses": [
+      "Elegir la potencia del lente para cirugía de catarata.",
+      "Planear el objetivo de visión lejana o cercana.",
+      "Personalizar el cálculo en ojos con antecedentes de cirugía refractiva."
+    ],
+    "clinicalSource": "https://optopol.com/products/revo-fc/"
+  },
+  {
+    "title": "Angio OCT",
+    "result": "assets/estudio-9-result.webp",
+    "photo": "assets/estudio-9-photo.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "color": "#dff3f0",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "OCTA",
+      "Angiografía por OCT",
+      "Angiografía por tomografía de coherencia óptica"
+    ],
+    "purpose": "Obtiene mapas de los pequeños vasos de la retina y la coroides a partir de la señal del movimiento de la sangre. Se realiza sin inyectar colorante y complementa las imágenes estructurales del OCT.",
+    "uses": [
+      "Vasos anormales asociados a degeneración macular.",
+      "Cambios de circulación en retinopatía diabética.",
+      "Alteraciones vasculares y zonas con menor perfusión retiniana."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/diseases/what-is-optical-coherence-tomography"
+  },
+  {
+    "title": "Campos visuales",
+    "result": "assets/estudio-10-result.webp",
+    "photo": "assets/estudio-10-photo.webp",
+    "source": "",
+    "credit": "Recreación visual del reporte de referencia",
+    "realPhoto": true,
+    "photoCredit": "Carrot (antes Virtual Field) · fotografía de referencia",
+    "photoSource": "https://carrot.io/",
+    "illustration": true,
+    "report": true,
+    "color": "#e8ecfa",
+    "aliases": [
+      "Campimetría",
+      "Perimetría",
+      "Campo visual computarizado"
+    ],
+    "purpose": "Mide la sensibilidad de la visión en distintos puntos mientras mantienes la mirada fija. Crea un mapa que permite localizar áreas donde la visión está disminuida y comparar su evolución en estudios posteriores.",
+    "uses": [
+      "Detección y seguimiento de pérdida visual por glaucoma.",
+      "Alteraciones del nervio óptico o de la vía visual.",
+      "Vigilancia de ciertos tratamientos, como hidroxicloroquina, cuando se indica."
+    ],
+    "clinicalSource": "https://www.aao.org/eye-health/tips-prevention/prueba-de-campo-visual"
+  },
+  {
+    "title": "UBM",
+    "result": "assets/estudio-11-result.webp",
+    "photo": "assets/estudio-11-photo.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "realPhoto": true,
+    "photoCredit": "Exploración UBM · imagen de referencia",
+    "photoSource": "",
+    "color": "#f8e8e6",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Ultrabiomicroscopía",
+      "Biomicroscopía ultrasónica",
+      "Ecografía de alta frecuencia del segmento anterior"
+    ],
+    "purpose": "Utiliza ultrasonido de alta frecuencia para estudiar en detalle el iris, el ángulo y el cuerpo ciliar. Permite ver estructuras detrás del iris que no se observan directamente durante una exploración habitual.",
+    "uses": [
+      "Glaucoma por cierre angular e iris en meseta.",
+      "Quistes o masas del iris y del cuerpo ciliar.",
+      "Posición de lentes intraoculares y alteraciones tras traumatismos o cirugía."
+    ],
+    "clinicalSource": "https://eyewiki.aao.org/Ultrasound_Biomicroscopy"
+  },
+  {
+    "title": "Refracción",
+    "result": "assets/estudio-12-result.webp",
+    "photo": "assets/estudio-12-photo.webp",
+    "source": "",
+    "credit": "Ejemplo de autorrefracción · sin datos de identificación",
+    "color": "#f5eddd",
+    "aliases": [
+      "Examen de graduación",
+      "Refracción ocular",
+      "Autorrefracción como medición inicial"
+    ],
+    "purpose": "Evalúa cómo enfocan tus ojos y qué corrección óptica puede mejorar tu visión. La medición automática orienta la graduación; la prueba con lentes permite ajustarla según tus respuestas y tus necesidades visuales.",
+    "uses": [
+      "Miopía, hipermetropía y astigmatismo.",
+      "Necesidad de apoyo para visión cercana por presbicia.",
+      "Actualización de la graduación de anteojos."
+    ],
+    "clinicalSource": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+  },
+  {
+    "title": "Estudios de ojo seco",
+    "result": "assets/meibografia.webp",
+    "photo": "assets/diagnostico.webp",
+    "source": "https://www.moptim.cn/pro_view-18.html",
+    "credit": "Moptim · imagen de referencia",
+    "frames": [
+      {
+        "kind": "result",
+        "src": "assets/meibografia.webp",
+        "label": "Meibografía",
+        "description": "Observa la estructura de las glándulas de Meibomio.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · imagen de referencia"
+      },
+      {
+        "kind": "result",
+        "src": "assets/nibut.webp",
+        "label": "Tiempo de ruptura lagrimal (TRL)",
+        "description": "Evalúa la estabilidad de la película lagrimal entre parpadeos.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · imagen de referencia"
+      },
+      {
+        "kind": "result",
+        "src": "assets/interferometria.webp",
+        "label": "Interferometría",
+        "description": "Observa los patrones de la capa lipídica de la lágrima.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · imagen de referencia"
+      },
+      {
+        "kind": "result",
+        "src": "assets/tincion.webp",
+        "label": "Tinción con fluoresceína",
+        "description": "Permite observar alteraciones en la superficie ocular.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · imagen de referencia"
+      },
+      {
+        "kind": "result",
+        "src": "assets/menisco.webp",
+        "label": "Altura del menisco lagrimal",
+        "description": "Aporta información sobre la cantidad de lágrima en el borde del párpado.",
+        "source": "https://www.moptim.cn/pro_view-18.html",
+        "credit": "Moptim · imagen de referencia"
+      },
+      {
+        "kind": "photo",
+        "src": "assets/diagnostico.webp",
+        "label": "Valoración de ojo seco",
+        "credit": "Escena ilustrativa generada"
+      }
+    ],
+    "color": "#e2f3f7",
+    "aliases": [
+      "Análisis de película lagrimal",
+      "Perfil de ojo seco",
+      "Evaluación de superficie ocular"
+    ],
+    "purpose": "Reúne cinco pruebas que aportan información sobre la estabilidad de la lágrima, su capa grasa, su cantidad y el estado de la superficie ocular. La meibografía muestra la estructura de las glándulas de Meibomio. Selecciona cada prueba para conocer qué evalúa.",
+    "uses": [
+      "Disfunción de glándulas de Meibomio y ojo seco evaporativo.",
+      "Disminución de lágrima o inestabilidad de la película lagrimal.",
+      "Alteraciones de la superficie ocular y seguimiento del tratamiento."
+    ],
+    "clinicalSource": "https://www.moptim.cn/pro_view-18.html"
+  },
+  {
+    "title": "Análisis de Demodex",
+    "result": "assets/demodex-microscopio.webp",
+    "photo": "assets/diagnostico.webp",
+    "source": "",
+    "credit": "Recreación ilustrativa · sin datos de pacientes",
+    "clinicalSource": "https://www.aao.org/eyenet/article/demodex-friendly-commensal-or-fiendish-foe",
+    "color": "#f4e6ee",
+    "illustration": true,
+    "report": true,
+    "aliases": [
+      "Microscopía de pestañas",
+      "Búsqueda de Demodex",
+      "Examen de pestañas para Demodex"
+    ],
+    "purpose": "Busca ácaros Demodex mediante la revisión de las pestañas y, cuando se indica, su observación al microscopio. La presencia de estos ácaros se interpreta junto con los signos del borde palpebral y los síntomas del paciente.",
+    "uses": [
+      "Blefaritis asociada a Demodex.",
+      "Comezón palpebral y depósitos alrededor de las pestañas.",
+      "Valoración de molestias persistentes del borde de los párpados."
+    ]
+  }
+]
