@@ -51,3 +51,7 @@ page='''<!doctype html><html lang="es-MX"><head><!-- Google Tag Manager -->
 for k,v in sorted({'DEFS':defs,'BRAND':brand,'CTA':cta,'ORDER':order,'CARDS':cards,'BLOG_CARDS':blog,'FAQ':faqs,'LOCATION':icon('location'),'LAYERS':icon('layers'),'EYE':icon('eye'),'CHECK':icon('check'),'ZOOM':icon('zoom'),'SCAN':icon('scan'),'WA':icon('wa'),'PHONE':icon('phone'),'FACEBOOK':icon('facebook'),'INSTAGRAM':icon('instagram'),'TIKTOK':icon('tiktok')}.items(),key=lambda kv:-len(kv[0])):page=page.replace(k,v)
 (D/'index.html').write_text(page)
 print(f'Built landing with {len(data)} study entries.')
+
+# Keep the shared insurer identities in both generated languages.
+from branding import apply_branding
+apply_branding()
