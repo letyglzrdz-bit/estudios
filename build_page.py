@@ -55,3 +55,7 @@ print(f'Built landing with {len(data)} study entries.')
 # Keep the shared insurer identities in both generated languages.
 from branding import apply_branding
 apply_branding()
+
+# Keep Spanish FAQs when the study catalogue is regenerated.
+from seo_faq import apply_seo_faq
+apply_seo_faq(D, languages=("es",))
